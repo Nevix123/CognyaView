@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4faf3">
+  <title>Cognya — A cloud workspace for people and AI agents</title>
+  <meta name="description" content="Watch Cognya agent teams, Python notebooks, the cloud IDE and scheduled workflows in action. Try a sample SQL and Python project with the data included.">
+  <meta property="og:title" content="Cognya — A cloud workspace for people and AI agents">
+  <meta property="og:description" content="Take the 45-second tour, pick a product demo or try a sample analysis.">
+  <meta property="og:image" content="assets/brand/showcase.jpg">
+  <link rel="icon" href="assets/brand/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="covers.css">
+  <script src="showcase.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.3a1.6 1.6 0 0 1 2.4-1.4l12.2 7.7a1.65 1.65 0 0 1 0 2.8L8.4 21.1A1.6 1.6 0 0 1 6 19.7Z"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  </svg>
+  <a class="skip" href="#demos">Skip to demos</a>
+
+  <div class="landscape" id="top">
+    <header class="wrap">
+      <a class="logo" href="#top"><img src="assets/brand/cognya-logo-light.svg" alt="Cognya" width="150" height="36"></a>
+      <nav id="navigation" aria-label="On this page">
+        <a href="#demos">Product demos</a>
+        <a href="#work">How it works</a>
+        <a href="#project">Sample project</a>
+      </nav>
+      <a class="site-link" href="https://cognya.ai/">Cognya.ai <svg class="icon"><use href="#external"/></svg></a>
+      <a class="btn primary" href="https://cognya.ai/waitlist/">Join the waitlist</a>
+      <button class="menu" aria-label="Page navigation" aria-expanded="false" aria-controls="navigation" hidden>
+        <svg class="icon" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </header>
+    <section class="hero wrap" aria-labelledby="headline">
+      <div class="scenery" aria-hidden="true">
+        <img class="distant" src="assets/brand/careers-balloon.webp" width="720" height="981" alt="">
+        <div class="balloon">
+          <img src="assets/brand/careers-balloon.webp" width="720" height="981" alt="" fetchpriority="high">
+          <img class="mark" src="assets/brand/cognya-mark.svg" width="128" height="128" alt="">
+        </div>
+        <svg class="birds" viewBox="0 0 120 68" fill="currentColor">
+          <path d="M42 14Q51 12 56 18Q62 10 74 10Q62 12 56 22Q49 15 42 14M77 35Q84 33 88 36Q93 31 101 31Q92 33 88 39Q83 35 77 35M8 49Q14 48 19 53Q24 48 32 49Q24 50 19 56Q13 50 8 49"/>
+        </svg>
+      </div>
+      <h1 id="headline">A cloud workspace for<br> <span>people and AI agents.</span></h1>
+      <p>Build a team of AI agents, run Python and SQL, and automate recurring work. Share the same files, tools and project knowledge in Cognya.</p>
+      <div class="actions">
+        <a class="btn primary" href="assets/demos/tour.mp4" data-demo="tour" data-title="Cognya in 45 seconds" data-description="Meet the agents, connect your data and explore the tools for analysis, automation and development.">
+          <svg class="icon"><use href="#play"/></svg> Watch the tour <span class="runtime">0:45</span>
+        </a>
+        <a class="btn secondary" href="#demos">Explore demos <svg class="icon"><use href="#down"/></svg></a>
+      </div>
+    </section>
+  </div>
+
+  <main>
+    <section class="gallery wrap" id="demos" aria-labelledby="demos-heading">
+      <div class="gallery-head">
+        <h2 id="demos-heading">Product demos</h2>
+        <div class="filters" role="group" aria-label="Filter demos" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All<span> demos</span></button>
+          <button type="button" data-filter="agents" aria-pressed="false">AI agents</button>
+          <button type="button" data-filter="code" aria-pressed="false">Code &amp; data</button>
+          <button type="button" data-filter="workspace" aria-pressed="false">Workspace</button>
+        </div>
+        <span class="sr-only" role="status" id="result-count"></span>
+      </div>
+      <div class="grid">
+        <a class="demo" href="assets/demos/agents-demo.mp4" data-demo="agents" data-group="agents"
+           data-description="Create Aurora, a data analyst who tracks weekly sales. Review her instructions and available skills, then inspect a search in Cognya Expert’s activity log.">
+          <div class="cover agents" aria-hidden="true">
+            <img src="assets/brand/team.svg" alt="" width="640" height="360">
+            <span class="play"><svg class="icon"><use href="#play"/></svg></span>
+          </div>
+          <h3>AI agents</h3>
+          <p>Give an agent a role, choose its skills and review the actions it takes.</p>
+          <span class="time">0:33</span>
+        </a>
+        <a class="demo" href="assets/demos/ide-demo.mp4" data-demo="ide" data-group="code"
+           data-description="Open the Cognya website project, inspect a script in the editor and launch Web Preview to check the homepage beside the code.">
+          <div class="cover ide" aria-hidden="true">
+            <div class="art">
+              <div class="editor pane"><span class="dots"></span>
+                <code><b>import</b> { chromium } <b>from</b> <i>'playwright'</i><br><br><b>const</b> browser = <b>await</b><br>&nbsp; chromium.<em>launch</em>({<br>&nbsp;&nbsp;&nbsp; headless: <b>false</b><br>&nbsp; })<br><br><b>const</b> page = <b>await</b><br>&nbsp; browser.<em>newPage</em>()</code>
+              </div>
+              <div class="site pane"><img src="assets/demos/ide-demo.webp" alt=""></div>
+            </div>
+            <span class="play"><svg class="icon"><use href="#play"/></svg></span>
+          </div>
+          <h3>Cloud IDE</h3>
+          <p>Edit project files and see the running website beside your code.</p>
+          <span class="time">0:19</span>
+        </a>
+        <a class="demo" href="assets/demos/notebook-demo.mp4" data-demo="notebook" data-group="code"
+           data-description="Open a notebook from Files. See the Python cell behind a week of cinema ticket sales and the Matplotlib chart that puts Saturday on top.">
+          <div class="cover notebook" aria-hidden="true">
+            <div class="art">
+              <img class="pane" src="assets/demos/notebook-demo.webp" alt="">
+              <div class="python pane"><img src="assets/icons/python.svg" alt=""></div>
+            </div>
+            <span class="play"><svg class="icon"><use href="#play"/></svg></span>
+          </div>
+          <h3>Python notebooks</h3>
+          <p>Turn raw data into a chart your team can check and rerun.</p>
+          <span class="time">0:17</span>
+        </a>
+        <a class="demo" href="assets/demos/connectors-demo.mp4" data-demo="connectors" data-group="agents code"
+           data-description="Check a GitHub connection, review model provider settings and see which PostgreSQL and SQL Server connections are available to agents.">
+          <div class="cover connectors" aria-hidden="true">
+            <div class="art">
+              <svg viewBox="0 0 320 180" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M66 46C128 46 103 90 160 90S192 46 254 46M83 128C121 128 107 90 160 90S199 128 237 128"/>
+              </svg>
+              <img class="pane" src="assets/icons/github.svg" alt="">
+              <img class="pane" src="assets/icons/postgres.svg" alt="">
+              <img class="pane" src="assets/icons/openai.svg" alt="">
+              <img class="pane" src="assets/icons/gmail.svg" alt="">
+              <img class="pane hub" src="assets/brand/cognya-mark.svg" alt="">
+            </div>
+            <span class="play"><svg class="icon"><use href="#play"/></svg></span>
+          </div>
+          <h3>Connectors</h3>
+          <p>Choose which repositories, apps and databases your agents can use.</p>
+          <span class="time">0:28</span>
+        </a>
+        <a class="demo" href="assets/demos/memory-demo.mp4" data-demo="memory" data-group="agents"
+           data-description="Explore the Sales reports node in Knowledge. Search for SQL Knowledge to find table schemas, example queries and guidance saved for later sessions.">
+          <div class="cover memory" aria-hidden="true">
+            <div class="art">
+              <div class="graph pane"><img src="assets/demos/memory-demo.webp" loading="lazy" alt=""></div>
+              <div class="note pane"><img src="assets/demos/memory-demo.webp" loading="lazy" alt=""></div>
+            </div>
+            <span class="play"><svg class="icon"><use href="#play"/></svg></span>
+          </div>
+          <h3>Project memory</h3>
+          <p>Save decisions, queries and reference files so the next session starts with context.</p>
+          <span class="time">0:14</span>
+        </a>
+        <a class="demo" href="assets/demos/scheduler-demo.mp4" data-demo="scheduler" data-group="agents workspace"
+           data-description="Review 12 hours of activity, open a completed sales pipeline run and check which jobs you can schedule next.">
+          <div class="cover scheduler" aria-hidden="true">
+            <div class="art">
+              <div class="pane"><img src="assets/demos/scheduler-demo.webp" loading="lazy" alt=""></div>
+              <svg class="clock pane" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round">
+                <circle cx="32" cy="32" r="22"/><path d="M32 18v14l10 5"/>
+              </svg>
+            </div>
+            <span class="play"><svg class="icon"><use href="#play"/></svg></span>
+          </div>
+          <h3>Scheduler</h3>
+          <p>Set up recurring jobs and trace a run when something needs attention.</p>
+          <span class="time">0:17</span>
+        </a>
+        <a class="demo" href="assets/demos/tools-demo.mp4" data-demo="tools" data-group="code workspace"
+           data-description="Read the opening week report, enter weekend sales in a spreadsheet, check the Markdown instructions and compare the daily totals in a notebook.">
+          <div class="cover tools" aria-hidden="true">
+            <div class="art">
+              <div class="files pane"><img src="assets/demos/tools-demo.webp" loading="lazy" alt=""></div>
+              <div class="ticket pane"><img src="assets/demos/tools-demo.webp" loading="lazy" alt=""></div>
+            </div>
+            <span class="play"><svg class="icon"><use href="#play"/></svg></span>
+          </div>
+          <h3>Workspace tools</h3>
+          <p>Check a report against a spreadsheet and a notebook in the same project.</p>
+          <span class="time">0:25</span>
+        </a>
+        <a class="demo" href="assets/demos/templates-demo.mp4" data-demo="templates" data-group="workspace"
+           data-description="Preview the Forma studio and Cove guesthouse websites. Switch to Slides and turn the pages of the Field Notes photo essay.">
+          <div class="cover templates" aria-hidden="true">
+            <div class="art"><div class="pane"><img src="assets/demos/templates-demo.webp" loading="lazy" alt=""></div></div>
+            <span class="play"><svg class="icon"><use href="#play"/></svg></span>
+          </div>
+          <h3>Website and slide templates</h3>
+          <p>Preview layouts for a new site or presentation before you start building.</p>
+          <span class="time">0:28</span>
+        </a>
+        <a class="demo" href="assets/demos/storage-demo.mp4" data-demo="storage" data-group="workspace"
+           data-description="Organise an itinerary and trip notes in Cloud Storage. Preview the photos in a subfolder and check how much space the files use.">
+          <div class="cover storage" aria-hidden="true">
+            <div class="art"><div class="pane"><img src="assets/demos/storage-demo.webp" loading="lazy" alt=""></div></div>
+            <span class="play"><svg class="icon"><use href="#play"/></svg></span>
+          </div>
+          <h3>Cloud storage</h3>
+          <p>Organise shared folders and preview files without leaving the workspace.</p>
+          <span class="time">0:32</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-heading">
+      <div class="wrap split">
+        <div class="copy">
+          <p class="eyebrow">How it works</p>
+          <h2 id="work-heading">Choose how much to delegate.</h2>
+          <dl>
+            <dt>Start on your own</dt>
+            <dd>Query a database, write code or open a notebook in a cloud environment set up for the project.</dd>
+            <dt>Work alongside an agent</dt>
+            <dd>Ask for a change, review the same files and edit the result yourself.</dd>
+            <dt>Hand off a recurring task</dt>
+            <dd>Schedule a weekly report, choose where approval is needed and inspect the run history when you return.</dd>
+          </dl>
+        </div>
+        <a class="feature" href="assets/demos/agents-task-demo.mp4" data-demo="agents-task"
+           data-title="Follow an agent task" data-description="Ask Cognya Expert to compare weekly sales by region. Follow the data engineer and analyst in the task tree, then check which region grew the most.">
+          <div class="cover">
+            <img src="assets/demos/agents-task-demo.webp" loading="lazy" alt="" width="1920" height="1080">
+            <span class="play"><svg class="icon"><use href="#play"/></svg></span>
+          </div>
+          <span>Watch agents compare weekly sales <span>0:25</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="wrap split example" id="project" aria-labelledby="example-heading">
+      <div class="copy">
+        <p class="eyebrow">Sample project</p>
+        <h2 id="example-heading">Why did revenue grow by 20% in June?</h2>
+        <p>Start with a SQL query and check the results in Python. In this fictional dataset, online sales account for £8,000 of the £10,000 increase. Retail accounts for the other £2,000.</p>
+        <div class="actions">
+          <a class="btn primary" download href="assets/example/revenue-analysis.ipynb"><svg class="icon"><use href="#save"/></svg> Notebook</a>
+          <a class="btn secondary" download href="assets/example/monthly-revenue.csv"><svg class="icon"><use href="#save"/></svg> Sample CSV</a>
+        </div>
+        <p class="hint">Save both files together and run the notebook with Python 3 and Matplotlib. The CSV includes the query results, so you can try it without a database or a Cognya account.</p>
+      </div>
+      <div class="study">
+        <div class="views" role="group" aria-label="Project screenshots">
+          <a href="assets/example/analysts-sql-chat.webp" aria-current="true">SQL Editor</a>
+          <a href="assets/example/analysts-files-notebook.webp">Notebook</a>
+          <a class="enlarge" href="assets/example/analysts-sql-chat.webp">Full size <svg class="icon"><use href="#external"/></svg></a>
+        </div>
+        <a class="screenshot" href="assets/example/analysts-sql-chat.webp">
+          <img src="assets/example/analysts-sql-chat.webp" alt="Monthly revenue in the SQL Editor, with the increase by sales channel in AI chat." loading="lazy" width="2720" height="1700">
+          <img src="assets/example/analysts-files-notebook.webp" alt="A notebook with the CSV, the Python checks and the chart of monthly sales." loading="lazy" width="2720" height="1700" hidden>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="logo" href="#top"><img src="assets/brand/cognya-logo-light.svg" alt="Cognya home" width="150" height="36"></a>
+      <a href="https://cognya.ai/">Cognya.ai <svg class="icon"><use href="#external"/></svg></a>
+      <a href="https://cognya.ai/contact/">Contact</a>
+      <a href="https://app.cognya.ai/">Login</a>
+      <a class="btn primary" href="https://cognya.ai/waitlist/">Join the waitlist</a>
+    </div>
+  </footer>
+
+  <dialog id="player" aria-labelledby="title" aria-describedby="description">
+    <div class="player-head">
+      <h2 id="title" aria-live="polite"></h2>
+      <form method="dialog">
+        <button aria-label="Close video" autofocus><svg class="icon" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+      </form>
+    </div>
+    <video controls playsinline preload="none" aria-labelledby="title" aria-describedby="description"></video>
+    <div class="player-foot">
+      <p id="description"></p>
+      <a class="download" download aria-label="Download video" title="Download video"><svg class="icon"><use href="#save"/></svg></a>
+      <button id="previous" aria-label="Previous demo"><svg class="icon"><use href="#next"/></svg></button>
+      <button id="next-demo" aria-label="Next demo"><svg class="icon"><use href="#next"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <title>Cognya Expert with two specialist agents</title>
+  <defs>
+    <radialGradient id="mint" cx=".33" cy=".18" r=".84">
+      <stop stop-color="#adffe5"/><stop offset=".42" stop-color="#42edab"/>
+      <stop offset=".82" stop-color="#0fc386"/><stop offset="1" stop-color="#069763"/>
+    </radialGradient>
+    <radialGradient id="rose" cx=".32" cy=".22" r=".8">
+      <stop stop-color="#ffd6cc"/><stop offset=".55" stop-color="#ff968c"/><stop offset="1" stop-color="#db575d"/>
+    </radialGradient>
+    <radialGradient id="blue" cx=".32" cy=".2" r=".85">
+      <stop stop-color="#d5f6ff"/><stop offset=".55" stop-color="#85cffa"/><stop offset="1" stop-color="#468cc3"/>
+    </radialGradient>
+    <linearGradient id="beret" x2=".8" y2="1">
+      <stop stop-color="#fd8b93"/><stop offset=".55" stop-color="#c64460"/><stop offset="1" stop-color="#862445"/>
+    </linearGradient>
+    <linearGradient id="cap" x2=".9" y2=".4">
+      <stop stop-color="#6de3c9"/><stop offset=".48" stop-color="#2ea394"/><stop offset="1" stop-color="#14665e"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-40%" width="200%" height="210%">
+      <feDropShadow dx="0" dy="13" stdDeviation="8" flood-color="#054f43" flood-opacity=".18"/>
+    </filter>
+    <g id="face" fill="#132637">
+      <ellipse cx="-23" cy="-3" rx="4.8" ry="7.6"/>
+      <ellipse cx="23" cy="-3" rx="4.8" ry="7.6"/>
+      <path d="M-10 11Q0 25 10 11" stroke="#132637" stroke-width="5" stroke-linecap="round" fill="none"/>
+    </g>
+    <path id="spark" d="M0-18Q2-2 16 0Q2 2 0 18Q-2 2-16 0Q-2-2 0-18" fill="white"/>
+  </defs>
+  <path d="M-20 226C55 130 141 285 239 163S437 82 475 143 595 220 670 74" stroke="#318767" stroke-width="2.4" stroke-dasharray="5 10" stroke-linecap="round" opacity=".5"/>
+  <use href="#spark" x="74" y="121"/><use href="#spark" transform="translate(397 79) scale(.85)"/>
+  <use href="#spark" transform="translate(560 221) scale(.7)"/>
+  <g transform="translate(164 183) rotate(-10)" filter="url(#shadow)">
+    <rect x="-61" y="-62" width="122" height="133" rx="54" fill="url(#rose)"/>
+    <g transform="translate(5 10)"><use href="#face"/></g>
+    <g stroke="#382538" stroke-width="5">
+      <circle cx="-18" cy="8" r="20"/><circle cx="28" cy="8" r="20"/>
+      <path d="M-54-2l16 6M1 5h8m38-2 12-4"/>
+    </g>
+    <path fill="#842446" d="M-54-36Q0-26 55-36v15Q0-8-54-21Z"/>
+    <path stroke="#8c3054" stroke-width="7" d="M0-70q0-15 10-16" stroke-linecap="round"/>
+    <path fill="url(#beret)" d="M-64-43C-74-77 45-91 65-51Q75-22 0-26Q-60-25-64-43Z"/>
+    <path d="M-47-50Q-36-62-10-63" stroke="#ffbfbe" opacity=".65" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(482 178) rotate(10)" filter="url(#shadow)">
+    <rect x="-61" y="-64" width="122" height="134" rx="54" fill="url(#blue)"/>
+    <g transform="translate(-6 12)"><use href="#face"/></g>
+    <path d="M-61-20C-62-94 57-103 61-22Z" fill="url(#cap)"/>
+    <path d="M-9-76q34 9 34 54" stroke="#104f4e" opacity=".45" stroke-width="3"/>
+    <path d="M-09-75h7" stroke="#15635b" stroke-width="8" stroke-linecap="round"/>
+    <path d="M61-25Q-7-26-61-24L-83-13Q-52 0 60-14Z" fill="#155d58"/>
+    <path d="M-84-14Q-43-28 25-23Q-18-5-84-14Z" fill="#23867b"/>
+  </g>
+  <g transform="translate(320 186)" filter="url(#shadow)">
+    <rect x="-83" y="-87" width="166" height="177" rx="76" fill="url(#mint)"/>
+    <g transform="scale(1.44)"><use href="#face"/></g>
+    <path d="M-59-43Q-49-61-30-66" stroke="white" stroke-width="8" stroke-linecap="round" opacity=".52"/>
+  </g>
+</svg>
