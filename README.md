@@ -6,6 +6,7 @@
   <a href="https://cognya.ai/"><strong>Cognya.ai</strong></a> &nbsp; · &nbsp;
   <a href="#product-demos">Product&nbsp;demos</a> &nbsp; · &nbsp;
   <a href="#try-the-sample-project">Sample&nbsp;project</a> &nbsp; · &nbsp;
+  <a href="https://discord.gg/sQWZTdkEGD">Discord</a> &nbsp; · &nbsp;
   <a href="https://cognya.ai/waitlist/"><strong>Join&nbsp;the&nbsp;waitlist</strong></a>
 </p>
 
@@ -84,5 +85,6 @@ Start a site or presentation from a template and keep shared files in the projec
   <strong>Cognya is in closed alpha.</strong><br>
   <a href="https://cognya.ai/waitlist/">Join the waitlist</a> &nbsp; · &nbsp;
   <a href="https://cognya.ai/solutions/">Explore use cases</a> &nbsp; · &nbsp;
+  <a href="https://discord.gg/sQWZTdkEGD">Join our Discord</a> &nbsp; · &nbsp;
   <a href="https://cognya.ai/contact/">Contact the team</a>
 </p>
